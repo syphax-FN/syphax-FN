@@ -8,30 +8,35 @@
 
 ### ⚡ Technologies & Compétences
 
-* **Langages :** Java, Python, C, C++, PHP, JavaScript, Dart, Swift, SQL
-* **Web & Frontend :** HTML, CSS, Vue.js (Nuxt 3), Symfony
-* **Backend & Architecture :** Spring Boot, Node.js, Microservices, REST API, Spring Security
-* **Bases de données & ORM :** PostgreSQL, MongoDB, MySQL, Prisma ORM
-* **Outils & DevOps :** Git, Docker, Shell, Linux, LaTeX
-* **Mobile :** Flutter, React Native, SwiftUI
+* **Backend :** Java, Spring Boot, Spring Data, Spring Security, Spring Cloud, Node.js
+* **API :** API REST, GraphQL, Architecture microservices
+* **Frontend :** Vue.js, Nuxt, Angular, TypeScript, HTML/CSS, Tailwind CSS
+* **Bases de données :** PostgreSQL, MySQL, MongoDB, Prisma ORM, Liquibase
+* **Outils :** Git, GitHub Actions (CI), Docker, Linux, Shell, Bruno
+* **IA :** Claude Code, OpenCode, Agentic coding, Context engineering, Spec-driven development
 
 ---
 
 ### 💼 Stage Master 2 — GIP RECIA (Programme [AVENIR(s) volet ESR](https://github.com))
 
-Dans le cadre du programme national d'orientation des parcours étudiants, j'ai participé à l'évolution technique de la plateforme ePortfolio. Mes contributions se sont concentrées sur l'interopérabilité des services et la modernisation des interfaces :
-* **Développement Full-Stack :** Conception de nouvelles fonctionnalités métiers de bout en bout, en articulant un backend robuste sous Spring Boot et des interfaces dynamiques avec Vue.js.
-* **Architecture & API :** Conception, documentation et optimisation d'API REST pour assurer la communication entre les différents services de l'écosystème, notamment sur le dépôt public [avenirs-cofolio-client](https://github.com/avenirs-esr/avenirs-cofolio-client).
-* **Intégration d'un Design System :** Utilisation et intégration des composants d'interface réutilisables issus de la bibliothèque de l'organisation ([avenirs-dsav](https://github.com/avenirs-esr/avenirs-dsav)) pour garantir l'uniformité et la performance du frontend.
+**Développeur Full Stack – Projet Cofolio (programme AVENIRS)** · Avr. 2026 – Sept. 2026
+* Développement frontend et backend de modules d'une plateforme SaaS en architecture microservices.
+* Développement et évolution de services API REST en Java, Spring Boot et Spring Data.
+* Interfaces web en Vue.js, TypeScript et TanStack Query, dans le respect des règles WCAG/RGAA.
+* Tests unitaires et E2E avec Playwright, qualification fonctionnelle.
+* Participation aux ateliers de refinement, sprint planning, sprint review et qualification des user stories.
+* Analyse et correction d'anomalies signalées en production.
+* Travail en autonomie au sein d'une équipe projet nationale fonctionnant en distanciel.
 
 ---
 
 ### 🌐 Projet de Production — [Rotring Services](https://rotringservices.fr)
 
-Développement d'une application web dynamique complète et sur mesure, actuellement en production pour répondre aux besoins de gestion et de visibilité d'un cabinet d'architecte :
-* **Refonte d'architecture :** Migration intégrale d'une ancienne infrastructure de site statique vers une architecture d'application moderne, scalable et entièrement typée en TypeScript.
-* **Espace Administrateur (CMS dédié) :** Conception d'un back-office sécurisé sous Nuxt 3 permettant aux administrateurs de gérer de manière autonome leurs projets, la publication de médias et les contenus du site.
-* **Modélisation de données :** Conception du schéma relationnel de la base de données PostgreSQL et implémentation des requêtes via l'ORM Prisma pour optimiser les performances d'accès aux données.
+**Freelance – Développeur Full Stack** · Déc. 2025 – Avr. 2026
+* Refonte d'un site vitrine statique en application web moderne.
+* Développement avec Nuxt, Vue.js et TypeScript.
+* Création d'un espace administrateur de gestion des contenus.
+* Gestion des données avec Prisma ORM et PostgreSQL.
 
 ---
 
