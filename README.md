@@ -1,4 +1,4 @@
-<h1 align="center">💻 Ingénieur Logiciel & Développeur Full-Stack Junior</h1>
+<h1 align="center">💻 Ingénieur Logiciel & Développeur Full-Stack </h1>
 
 <p align="center">
   Conception, développement et optimisation d'applications web, mobiles, d'architectures logicielles et de services d'infrastructure.
